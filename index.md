@@ -38,10 +38,13 @@
 ### <font size=6>发表期刊论文列表
 
 <font size="4" color=black>（一）第一作者（#）/通讯作者（*）</font>
+- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  <b>Zhen Tian</b>,Enlai Ouyang, Quan Zou, Xiaoqiang Yan<sup>*</sup> . Multi-view Clustering with Cauchy-Schwarz Mutual Information Maximin. <b>IEEE Transactions on Image Processing, 2026.</b></font></p>
+
+
+- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>   Xiaoqiang Yan, Fengshou Han, Yunpeng Wu, <b>Zhen Tian<sup>*</sup></b>,. Compact and informative representation learning for scRNA-seq data clustering with masked information bottleneck. <b>BMC Biology, 2026.</b></font></p>
 
 - <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  <b>Zhen Tian</b>, Miao Jiang, Jin Li, Wenjie Zhang∗, Mingliang Xu∗. Adaptive Feature Selection with Hierarchical Learning for Drug-Target Interaction Prediction. <b>IEEE Journal of Biomedical and Health Informatics, 2026, Accepted.</b></font></p>
 
-- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black> Xiaoqiang Yan, Fengshou Han, Yunpeng Wu, <b>Zhen Tian  <sup>*</sup> </b>. Compact and Informative Representation Learning for scRNA-seq Data Clustering with Masked Information Bottleneck. <b>BMC Biology, 2026, Accepted.</b></font></p>
 
 - <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  Xiaoqiang Yan, Shike Du, Quan Zou, <b>Zhen Tian  <sup>*</sup> </b>. Differentiable Graph Clustering with Structural Grouping for Single-cell RNA-seq Data. <b>Bioinformatics, 2025, 41(7): btaf347.</b></font></p>
 
