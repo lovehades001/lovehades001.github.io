@@ -1,5 +1,5 @@
 ### <font size=6>个人简介</font>
-<p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>田侦，男，郑州大学特聘教授（青年拔尖岗），博士生导师，国家超算中心特聘研究员，中国计算机学会生物信息学专委会委员。2017年11月毕业于哈尔滨工业大学，获得计算机科学与技术专业博士学位。2018年3月至今在郑州大学计算机与人工智能学院软件工程系任教。主要讲授《微机原理及接口技术》《算法设计与分析》等课程，主要研究方向机器学习，数据挖掘和生物信息学。目前主持（完成）国家自然科学基金3项，河南省优秀青年基金1项，河南省博士后基金1项，河南省科技攻关项目1项。目前已在Bioinformatics, BMC biology, Briefings in Bioinformatics, PCB, JBHI, JAS, BMC Bioinformatics，Expert Systems with Applications ,TCBB, BMC Systems Biology和BIBM等学术期刊和会议上发表多篇论文，多次担任Bioinformatics, Communication Biology, Briefings in Bioinformatics, TCBB和BIBM等期刊和会议审稿人，详情请见 <a href="https://scholar.google.com/citations?hl=zh-CN&user=6Eni8IgAAAAJ&view_op=list_works">Google Scholar</a> 。</font></p>
+<p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>田侦，男，郑州大学特聘教授（青年拔尖岗），博士生导师，国家超算中心特聘研究员，中国计算机学会生物信息学专委会委员,计算机与人工智能学院院长助理，计算机科学与技术系主任。2017年11月毕业于哈尔滨工业大学，获得计算机科学与技术专业博士学位。2018年3月至今在郑州大学计算机与人工智能学院软件工程系任教。主要讲授《微机原理及接口技术》《算法设计与分析》等课程，主要研究方向机器学习，数据挖掘和生物信息学。目前主持（完成）国家自然科学基金3项，河南省优秀青年基金1项，河南省博士后基金1项，河南省科技攻关项目1项。目前已在Bioinformatics, BMC biology, Briefings in Bioinformatics, PCB, JBHI, JAS, BMC Bioinformatics，Expert Systems with Applications ,TCBB, BMC Systems Biology和BIBM等学术期刊和会议上发表多篇论文，多次担任Bioinformatics, Communication Biology, Briefings in Bioinformatics, TCBB和BIBM等期刊和会议审稿人，详情请见 <a href="https://scholar.google.com/citations?hl=zh-CN&user=6Eni8IgAAAAJ&view_op=list_works">Google Scholar</a> 。</font></p>
 
 ### <font size=6>教育与工作经历</font>
 - <font size="4" color=black>2025年01月至今，郑州大学，计算机与人工智能学院，郑州大学学科特聘教授</font>
@@ -40,11 +40,15 @@
 <font size="4" color=black>（一）第一作者（#）/通讯作者（*）</font>
 - <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  <b>Zhen Tian</b>,Enlai Ouyang, Quan Zou, Xiaoqiang Yan<sup>*</sup> . Multi-view Clustering with Cauchy-Schwarz Mutual Information Maximin. <b>IEEE Transactions on Image Processing, 2026.</b></font></p>
 
+- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>   Xiaoqiang Yan, Yujuan Fang, Quan Zou, <b>Zhen Tian</b><sup>*</sup> . Layer-wise Contrastive Multi-view Clustering with Dynamic Information Flow.  <b>IEEE Transactions on Neural Networks and Learning Systems, 2026.  </b> <b>ACCEPT </b>.</b></font></p>
 
-- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>   Xiaoqiang Yan, Fengshou Han, Yunpeng Wu, <b>Zhen Tian<sup>*</sup></b>,. Compact and informative representation learning for scRNA-seq data clustering with masked information bottleneck. <b>BMC Biology, 2026.</b></font></p>
+- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>   Xiaoqiang Yan, Fengshou Han, Yunpeng Wu, <b>Zhen Tian<sup>*</sup></b>. Compact and informative representation learning for scRNA-seq data clustering with masked information bottleneck. <b>BMC Biology, 2026.</b></font></p>
 
 - <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  <b>Zhen Tian</b>, Miao Jiang, Jin Li, Wenjie Zhang∗, Mingliang Xu∗. Adaptive Feature Selection with Hierarchical Learning for Drug-Target Interaction Prediction. <b>IEEE Journal of Biomedical and Health Informatics, 2026, Accepted.</b></font></p>
 
+- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  Wenjie Zhang <b>Zhen Tian</b>, Heart Sound Classification Using Kernel Partial Least Squares with Easy MKL-derived Kernels. <b>Current Bioinformatics, 2026, 21(5): 432-443.</b></font></p>
+
+- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  Shuai Lu, Yuguang Li, Di Wu, Mengchao Yuan, Xiaofei Nan, Zhen Tian, Dual-View Graph Learning and Parameter-Efficient Fine-Tuning for Imbalanced Antibody Paratope Prediction[J]. IEEE Journal of Biomedical and Health Informatics, 2026.</b></font></p>
 
 - <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  Xiaoqiang Yan, Shike Du, Quan Zou, <b>Zhen Tian  <sup>*</sup> </b>. Differentiable Graph Clustering with Structural Grouping for Single-cell RNA-seq Data. <b>Bioinformatics, 2025, 41(7): btaf347.</b></font></p>
 
@@ -113,6 +117,8 @@
 
 ### <font size=6>培养学生</font>
 - <font size="4" color=black>董知沅（Zhiyuan Dong）2025级博士</font>
+- <font size="4" color=black>刘鑫源（Xinyuan Liu）2026级博士</font>
+- <font size="4" color=black>吕明阳 （Mingyang LV）2026级博士</font>
 - <font size="4" color=black>方海川（Haichuan Fang）2019级硕士，郑州大学计算机学院读博（协助指导）</font> 
 - <font size="4" color=black>彭祥余（Xiangyu Peng）2020级硕士，商丘工学院（协助指导）</font>
 - <font size="4" color=black>余  跃（Yue Yu）2021级硕士，哈尔滨工业大学读博，国家奖学金获得者</font>
@@ -133,7 +139,7 @@
 - <font size="4" color=black>申旭阳（Xuyang Shen）2025级硕士</font>
 - <font size="4" color=black>李康（Kang Li）2025级硕士（协助指导）</font>
 - <font size="4" color=black>高经纬（Jingwei Gao）2025级硕士（协助指导）</font>
-- <font size="4" color=black>杨航（Hang Yang）2026级硕士（协助指导）</font>
+
 
 
 
