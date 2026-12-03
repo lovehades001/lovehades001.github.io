@@ -40,7 +40,7 @@
 <font size="4" color=black>（一）第一作者（#）/通讯作者（*）</font>
 - <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>  <b>Zhen Tian</b>,Enlai Ouyang, Quan Zou, Xiaoqiang Yan<sup>*</sup> . Multi-view Clustering with Cauchy-Schwarz Mutual Information Maximin. <b>IEEE Transactions on Image Processing, 2026.</b></font></p>
 
-- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>   Xiaoqiang Yan, Yujuan Fang, Quan Zou, <b>Zhen Tian</b><sup>*</sup> . Layer-wise Contrastive Multi-view Clustering with Dynamic Information Flow.  <b>IEEE Transactions on Neural Networks and Learning Systems, 2026.  </b> <b>ACCEPT </b>.</b></font></p>
+- <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>   Xiaoqiang Yan, Yujuan Fang, Quan Zou, <b>Zhen Tian</b><sup>*</sup> . Layer-wise Contrastive Multi-view Clustering with Dynamic Information Flow.  <b>IEEE Transactions on Neural Networks and Learning Systems, 2026.  </b> <b>ACCEPT </b>.
 
 - <p style="text-align:justify; text-justify:inter-ideograph;"><font size="4" color=black>   Xiaoqiang Yan, Fengshou Han, Yunpeng Wu, <b>Zhen Tian<sup>*</sup></b>. Compact and informative representation learning for scRNA-seq data clustering with masked information bottleneck. <b>BMC Biology, 2026.</b></font></p>
 
